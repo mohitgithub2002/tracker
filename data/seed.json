@@ -1,0 +1,269 @@
+{
+ "exportedAt": "2026-12-08",
+ "acts": [
+  {
+   "c": "#2f5bea",
+   "id": "work",
+   "n": "Vps Work"
+  },
+  {
+   "c": "#b7791f",
+   "id": "break",
+   "n": "Break"
+  },
+  {
+   "c": "#1f9d55",
+   "id": "dog",
+   "n": "Dog walk"
+  },
+  {
+   "c": "#e4572e",
+   "id": "meal",
+   "n": "Eating"
+  },
+  {
+   "c": "#7b4fd6",
+   "id": "learn",
+   "n": "Our business"
+  },
+  {
+   "arch": true,
+   "c": "#0e8a8a",
+   "id": "exercise",
+   "n": "Exercise"
+  },
+  {
+   "c": "#5d6b7a",
+   "id": "commute",
+   "n": "Washroom bathroom"
+  },
+  {
+   "c": "#d6336c",
+   "id": "sleep",
+   "n": "Sleep"
+  },
+  {
+   "c": "#8a5a44",
+   "id": "mxcnabfcjhn80",
+   "n": "Dog Food"
+  },
+  {
+   "c": "#2f5bea",
+   "id": "mxcnn4zsaagnb",
+   "n": "Sit and relax"
+  },
+  {
+   "c": "#1f9d55",
+   "id": "mxcnnibvqoiws",
+   "n": "Plan and thinking"
+  },
+  {
+   "c": "#e4572e",
+   "id": "mxcnqg5nbnrgh",
+   "n": "Revenuelogy work"
+  },
+  {
+   "c": "#c2185b",
+   "id": "mxcnr0yuo3d2b",
+   "n": "Talking with Sudhanshu"
+  },
+  {
+   "c": "#0e8a8a",
+   "id": "mxcnrfc2j1whk",
+   "n": "Goyal family"
+  },
+  {
+   "c": "#1f9d55",
+   "id": "mxctu9irz4p5i",
+   "n": "My jaan time 😘"
+  }
+ ],
+ "running": {
+  "a": "break",
+  "s": 1796667919422
+ },
+ "days": {
+  "2026-12-07": [
+   {
+    "a": "dog",
+    "e": 1796609220000,
+    "id": "mxcmrfunn0vbj",
+    "s": 1796607000000
+   },
+   {
+    "a": "dog",
+    "e": 1796610640976,
+    "id": "mxcnl6q8vpmdi",
+    "s": 1796609210458
+   },
+   {
+    "a": "mxcnabfcjhn80",
+    "e": 1796610755556,
+    "id": "mxcnnn50ajjvh",
+    "s": 1796610647870
+   },
+   {
+    "a": "mxcnn4zsaagnb",
+    "e": 1796611023318,
+    "id": "mxcntdqumxolo",
+    "s": 1796610755556
+   },
+   {
+    "a": "commute",
+    "e": 1796611363675,
+    "id": "mxco0od7tapm2",
+    "s": 1796611023318
+   },
+   {
+    "a": "mxcnnibvqoiws",
+    "e": 1796612651657,
+    "id": "mxcosa6hf12r6",
+    "s": 1796611363675
+   },
+   {
+    "a": "learn",
+    "e": 1796614279386,
+    "id": "mxcpr656ny8mi",
+    "s": 1796612651657
+   },
+   {
+    "a": "commute",
+    "e": 1796614680000,
+    "id": "mxcr7dbjeoy38",
+    "s": 1796614260000
+   },
+   {
+    "a": "learn",
+    "e": 1796616720000,
+    "id": "mxcr8375msitz",
+    "s": 1796614680000
+   },
+   {
+    "a": "mxcnn4zsaagnb",
+    "e": 1796617166593,
+    "id": "mxcrh1xdel1w5",
+    "s": 1796616748337
+   },
+   {
+    "a": "dog",
+    "e": 1796617376500,
+    "id": "mxcrljw4zyxbo",
+    "s": 1796617166593
+   },
+   {
+    "a": "mxcnabfcjhn80",
+    "e": 1796617923087,
+    "id": "mxcrx9n3icleh",
+    "s": 1796617387405
+   },
+   {
+    "a": "learn",
+    "e": 1796619437110,
+    "id": "mxcstpva9lgdx",
+    "s": 1796617925352
+   },
+   {
+    "a": "mxcnn4zsaagnb",
+    "e": 1796620620000,
+    "id": "mxctuazxwfl2a",
+    "s": 1796619420000
+   },
+   {
+    "a": "mxctu9irz4p5i",
+    "e": 1796623860000,
+    "id": "mxcvgwrrp6bqx",
+    "s": 1796620620000
+   },
+   {
+    "a": "dog",
+    "e": 1796624112903,
+    "id": "mxcvlxqfur1o9",
+    "s": 1796623878375
+   },
+   {
+    "a": "sleep",
+    "e": 1796628993182,
+    "id": "mxcyijdqvwy9e",
+    "s": 1796624112903
+   },
+   {
+    "a": "mxcnabfcjhn80",
+    "e": 1796629424238,
+    "id": "mxcyrrzi6yabi",
+    "s": 1796628993182
+   },
+   {
+    "a": "learn",
+    "e": 1796640977648,
+    "id": "mxd5nenkefqcy",
+    "s": 1796629424238
+   },
+   {
+    "a": "dog",
+    "e": 1796641292043,
+    "id": "mxd5u58sm885z",
+    "s": 1796640977648
+   },
+   {
+    "a": "mxcnn4zsaagnb",
+    "e": 1796642278193,
+    "id": "mxd6fa5thcyoa",
+    "s": 1796641295225
+   },
+   {
+    "a": "dog",
+    "e": 1796643131983,
+    "id": "mxd6xky7hnu38",
+    "s": 1796642278193
+   },
+   {
+    "a": "meal",
+    "e": 1796646600000,
+    "id": "mxd9gcjlbl957",
+    "s": 1796643120000
+   },
+   {
+    "a": "work",
+    "e": 1796650260000,
+    "id": "mxdb6qujtfx03",
+    "s": 1796646600000
+   },
+   {
+    "a": "break",
+    "e": 1796651181456,
+    "id": "mxdbq3yozqu7h",
+    "s": 1796650277995
+   },
+   {
+    "a": "mxcnabfcjhn80",
+    "e": 1796653087835,
+    "id": "mxdcuyxn9w6u5",
+    "s": 1796651181456
+   },
+   {
+    "a": "work",
+    "e": 1796654428947,
+    "id": "mxddnpqrvargf",
+    "s": 1796653087835
+   },
+   {
+    "a": "learn",
+    "e": 1796662200000,
+    "id": "mxdlmh118rl9s",
+    "s": 1796654400000
+   },
+   {
+    "a": "dog",
+    "e": 1796665500000,
+    "id": "mxdlmp352gv2h",
+    "s": 1796662200000
+   },
+   {
+    "a": "mxcnrfc2j1whk",
+    "e": 1796667900000,
+    "id": "mxdlov26812ks",
+    "s": 1796665500000
+   }
+  ]
+ }
+}

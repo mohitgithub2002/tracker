@@ -1,0 +1,22 @@
+{
+  "name": "day-clock",
+  "version": "1.0.0",
+  "description": "Day Clock: punch-clock activity tracker (Next.js + MySQL)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3000}"
+  },
+  "dependencies": {
+    "@next/swc-wasm-nodejs": "^15.5.29",
+    "jspdf": "^4.2.1",
+    "mysql2": "^3.26.1",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
